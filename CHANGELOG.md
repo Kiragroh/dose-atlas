@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add local69-profile1 for offline research with weighted geometry or synthetic spheres. Includes numeric tree weights, an exploratory high-dose profile, JSON summaries, pointwise NPZ output and synthetic tests. Existing GUI and export behavior remain unchanged.
+
 ## 0.1.0 — 2026-09-27 (research source prerelease)
 
 - Initial standalone publication of the geometry-based SRS surrogate, interactive GUI, evaluation and DICOM export source.

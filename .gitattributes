@@ -3,3 +3,4 @@ artifacts/model_card.json -text whitespace=cr-at-eol
 artifacts/dose_calibration.json -text whitespace=cr-at-eol
 artifacts/overview/model_card.json -text whitespace=cr-at-eol
 *.joblib binary
+local69/forest.json -text

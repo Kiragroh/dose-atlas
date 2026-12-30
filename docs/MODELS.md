@@ -1,5 +1,9 @@
 # Model availability, installation and training
 
+## CPU model for target-local scripting
+
+The [local69 model card and examples](../local69/README.md) describe the separate 69-course model. Its checked numeric forest is supplied in local69/forest.json. The application weights and training instructions below apply to the interactive full-field workflow.
+
 ## Included research weights
 
 Original trained weights are distributed with the maintainer's explicit authorization: the near-target HGB, matching empirical calibration and experimental distal HGB. Clinical training DICOMs and voxel caches are not distributed. See `artifacts/MODEL_MANIFEST.json` for exact SHA-256 hashes, variant boundaries and provenance. The GUI demo uses these weights on artificial geometry; publication examples use patient-held-out predictions instead of this all-case-trained deployment model.

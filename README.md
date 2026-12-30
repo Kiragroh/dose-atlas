@@ -14,6 +14,15 @@ Turn selected target contours and an explicit prescription into an estimated thr
 
 *AI-generated conceptual illustrations, not patient anatomy, application screenshots or measured results. The DVH sketch is illustrative; application DVHs are empirical voxel-based curves. CT/anatomical intensities are not model inputs.*
 
+## Quick dose estimates for scripts and agents
+
+The [local69 CPU simulator](local69/README.md) accepts synthetic spheres or weighted target points. It was trained on **69 multi-target courses with 313 targets**. It returns local dose samples, D98, D50, D2, sampled maxima and V100. Its exploratory high-dose profile is documented in the [model card](local69/README.md#model-card--local69-profile1).
+
+    python -m pip install -r local69/requirements.txt
+    python -m local69 --spheres local69/seven.json --out example7
+
+The result is printed as JSON and saved with pointwise doses in the new directory. No model download or cloud account is required. The interactive full-field application described below uses its original weights. Use local69 only for target-local research.
+
 ## What is included?
 
 - Local Python/FastAPI application with a browser GUI; German/English and light/dark modes.
